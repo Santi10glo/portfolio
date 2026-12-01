@@ -1,0 +1,5 @@
+PORTFOLIO SANTIAGO TORRETTA
+1. Descomprimí la carpeta y abrí index.html en tu navegador.
+2. Para publicarlo, subí la carpeta completa a un hosting estático (por ejemplo Cloudflare Pages) y compartí el link.
+3. Las capturas están en la carpeta img/. Pendiente: captura del sitio del Club Sportivo 9 de Julio (sección 04).
+4. Cambiar la foto: reemplazá img/santiago.jpg conservando el nombre.
